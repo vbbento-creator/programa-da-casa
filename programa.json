@@ -1,0 +1,18 @@
+{
+ "client_id": "https://vbbento-creator.github.io/programa-da-casa/programa.json",
+ "client_name": "Financas da casa",
+ "redirect_uris": [
+  "http://localhost:8020/importar/belvo/voltou/",
+  "http://127.0.0.1:8020/importar/belvo/voltou/",
+  "http://localhost:8021/importar/belvo/voltou/",
+  "http://127.0.0.1:8021/importar/belvo/voltou/"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "token_endpoint_auth_method": "none"
+}
